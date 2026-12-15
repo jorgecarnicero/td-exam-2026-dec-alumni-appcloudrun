@@ -37,10 +37,9 @@ jobs:
         REGION: us-central1
       run: |
         gcloud run deploy $SERVICE_NAME \
-            --image=$IMAGE_NAME \
+            --image=$IMAGE_NAME \ 
             --region=$REGION  \
             --platform=gke \
-            --allow-unauthenticated \
             --port=8080 \
             --set-env-vars VERSION=2.0-jorge \
             --memory 256Mi
