@@ -40,7 +40,6 @@ jobs:
             --image=$IMAGE_NAME \
             --region=$REGION  \
             --platform=kubernetes \
-            --allow-unauthenticated \
             --port=8080 \
             --set-env-vars VERSION=2.0-jorge \
             --memory 256Mi
