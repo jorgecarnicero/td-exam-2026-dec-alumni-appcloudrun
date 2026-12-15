@@ -38,8 +38,9 @@ jobs:
       run: |
         gcloud run deploy $SERVICE_NAME \
             --image=$IMAGE_NAME \
-            --cluster-location=$REGION  \
-            --platform=gke \
+            --region=$REGION  \
+            --platform=kubernetes \
+            --allow-unauthenticated \
             --port=8080 \
             --set-env-vars VERSION=2.0-jorge \
             --memory 256Mi
