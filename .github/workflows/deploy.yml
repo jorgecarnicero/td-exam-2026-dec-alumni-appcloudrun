@@ -39,7 +39,7 @@ jobs:
         gcloud run deploy $SERVICE_NAME \
             --image=$IMAGE_NAME \
             --region=$REGION  \
-            --platform=app \
+            --platform=gke \
             --allow-unauthenticated \
             --port=8080 \
             --set-env-vars VERSION=2.0-jorge \
